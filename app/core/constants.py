@@ -1,0 +1,3 @@
+SUPPORTED_FILE_TYPES = ["pdf", "docx"]
+
+TOP_K_RESULTS = 5

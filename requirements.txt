@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pymongo
+motor
+langchain
+langchain-community
+langchain-core
+langgraph
+chromadb
+sentence-transformers
+pypdf
+python-docx
+python-dotenv
+pydantic
